@@ -1,0 +1,7 @@
+scenario,heuristic,out_edges_from_seeds,distinct_one_hop_neighbours
+A_raw,PageRank,1404,1398
+A_raw,Out-degree,5473,4033
+A_raw,In-degree,1400,1303
+B_reversed,PageRank,10957,10199
+B_reversed,Out-degree,7176,5803
+B_reversed,In-degree,14452,8819

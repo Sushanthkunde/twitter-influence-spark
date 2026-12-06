@@ -1,0 +1,4 @@
+pair,pearson,spearman,top10_overlap,top100_overlap
+PageRank vs In-degree,0.6140645937336441,0.8746942859803708,5,60
+PageRank vs Out-degree,0.21611769058704877,0.5710562352878972,2,7
+In-degree vs Out-degree,0.5466696515287406,0.726960235572493,2,23
